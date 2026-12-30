@@ -1,0 +1,50 @@
+[
+  {
+    "condition": "Seasonal Cold / Viral URI",
+    "symptoms": "runny nose sneezing sore throat mild cough congestion fatigue headache",
+    "urgency": "Low",
+    "guidance": "Rest, stay well hydrated, use warm saltwater gargles, and monitor symptoms. Consult a doctor if fever persists beyond 3 days."
+  },
+  {
+    "condition": "Influenza (Flu)",
+    "symptoms": "high fever chills body aches muscle pain fatigue dry cough headache sore throat",
+    "urgency": "Moderate",
+    "guidance": "Prioritize rest and fluids. Seek medical advice promptly if you are in a high-risk group or experience shortness of breath."
+  },
+  {
+    "condition": "Migraine",
+    "symptoms": "throbbing headache sensitivity to light nausea blurred vision dizziness one sided head pain",
+    "urgency": "Low to Moderate",
+    "guidance": "Rest in a quiet, dark room, hydrate, and track triggers. Seek urgent care for sudden, severe 'thunderclap' headaches."
+  },
+  {
+    "condition": "Dehydration / Heat Exhaustion",
+    "symptoms": "dizziness dry mouth dark urine fatigue thirst headache lightheaded muscle cramps",
+    "urgency": "Moderate",
+    "guidance": "Move to a cool place and sip oral rehydration fluids or water. Seek medical help if vomiting, confusion, or fainting occurs."
+  },
+  {
+    "condition": "Possible Hypertension Spike",
+    "symptoms": "severe headache blurred vision chest discomfort shortness of breath dizziness nosebleed",
+    "urgency": "High",
+    "guidance": "Check blood pressure immediately if a monitor is available. Seek urgent medical evaluation, especially with chest pain or vision changes."
+  },
+  {
+    "condition": "Acid Reflux / GERD",
+    "symptoms": "heartburn burning chest pain sour taste bloating difficulty swallowing nausea after eating",
+    "urgency": "Low",
+    "guidance": "Avoid spicy or heavy meals close to bedtime, elevate your head while sleeping, and discuss persistent symptoms with a physician."
+  },
+  {
+    "condition": "Anxiety / Acute Stress",
+    "symptoms": "racing heart restlessness sweating trembling shortness of breath trouble sleeping worry chest tightness",
+    "urgency": "Low to Moderate",
+    "guidance": "Try slow, paced breathing (4-4-6) and grounding exercises. Always rule out cardiac causes if chest pain or breathlessness is new."
+  },
+  {
+    "condition": "Acute Gastroenteritis",
+    "symptoms": "nausea vomiting diarrhea stomach cramps fever dehydration weakness",
+    "urgency": "Moderate",
+    "guidance": "Focus on oral rehydration salts and bland foods. Seek medical care if unable to keep fluids down for 24 hours or if symptoms worsen."
+  }
+]
